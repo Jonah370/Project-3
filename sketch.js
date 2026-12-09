@@ -16,14 +16,14 @@ let clickText;
 async function setup() {
   canvas = createCanvas(1000, 500);
   background(7,50,222);
-  backgroundPop = await loadImage("./assets/BackgroundPop.png");
-  boot = await loadImage("./assets/Boot.png");
-  chest = await loadImage("./assets/Chest.png");
-  diamond = await loadImage("./assets/Diamond.png");
-  doubloon = await loadImage("./assets/Doubloon.png");
-  eyepatch = await loadImage("./assets/Eyepatch.png");
-  seaweed = await loadImage("./assets/Seaweed.png");
-  ship = await loadImage("./assets/Ship.png");
+  backgroundPop = await loadImage("./Assets/BackgroundPop.png");
+  boot = await loadImage("./Assets/Boot.png");
+  chest = await loadImage("./Assets/Chest.png");
+  diamond = await loadImage("./Assets/Diamond.png");
+  doubloon = await loadImage("./Assets/Doubloon.png");
+  eyepatch = await loadImage("./Assets/Eyepatch.png");
+  seaweed = await loadImage("./Assets/Seaweed.png");
+  ship = await loadImage("./Assets/Ship.png");
   textSize(50);
 
   textMode(CENTER);
@@ -54,7 +54,7 @@ function draw() {
     text("One in 100",500,50);
     image(seaweed,500,250);
   } else {
-    text("One in 10",500,50);
+    text("1 in 10",500,50);
     image(boot,500,250);
   }
 }
