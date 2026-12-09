@@ -39,22 +39,22 @@ function draw() {
   image(backgroundPop,500,250)
  
   if (currentNum<1) {
-    text("One in a million!",500,100);
+    text("One in a million!",500,50);
     image(ship,500,250);
   } else if (currentNum<10) {
-    text("One in 100,000",500,100);
+    text("One in 100,000",500,50);
     image(diamond,500,250);
   } else if (currentNum<100) {
-    text("One in 10,000",500,100);
+    text("One in 10,000",500,50);
     image(doubloon,500,250);
   } else if (currentNum<1000) {
-    text("One in 1,000",500,100);
+    text("One in 1,000",500,50);
     image(eyepatch,500,250);
   } else if (currentNum<10000) {
-    text("One in 100",500,100);
+    text("One in 100",500,50);
     image(seaweed,500,250);
   } else {
-    text("One in 10",500,100);
+    text("One in 10",500,50);
     image(boot,500,250);
   }
 }
